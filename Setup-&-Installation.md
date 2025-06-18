@@ -16,13 +16,13 @@ Initial data collection is maintained in Excel spreadsheets. Access the files he
 
 To access the central SQL database, install [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) (version 8 or newer), then use the following credentials:
 
-'''
+```
 Server: mdt-aws-dev.cthr7xwftrcv.us-east-1.rds.amazonaws.com
 Port: 3306
 Database: cap_database
 User: admin
 Password: reality1*
-'''
+```
 
 ### Additional Notes:
 - Connect using the **DEV** connection.
@@ -39,20 +39,20 @@ To work with data visualizations, install:
 
 ### Connect Tableau Desktop to MySQL using:
 
-'''
+```
 Server: mdt-aws-dev.cthr7xwftrcv.us-east-1.rds.amazonaws.com
 Port: 3306
 Database: cap_database
 User: admin
 Password: reality1*
-'''
+```
 
 ### Tableau Public Credentials:
 
-'''
+```
 Username: Scott.Guenther@uga.edu
 Password: CAPDashboard25!
-'''
+```
 
 ---
 
@@ -60,10 +60,10 @@ Password: CAPDashboard25!
 
 To publish dashboards to the website, log into [Webflow](https://webflow.com/):
 
-'''
+```
 Username: kathryny@uga.edu
 Password: NSFxCAP2025!
-'''
+```
 
 ---
 
