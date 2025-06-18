@@ -18,7 +18,7 @@ The workflow moves through the following stages:
 
 ## 🌐 Live Resources
 
-- Tableau Public Dashboards: [https://public.tableau.com/app/profile/capdata/vizzes]
+- Tableau Public Dashboards: [(https://public.tableau.com/app/profile/capdata/vizzes)]
 - Webflow Site: [https://kathryns-superb-site-d90299.webflow.io/data]
 - SQL Access Instructions: [[Setup & Installation]]
 
