@@ -70,4 +70,3 @@ If a recent change to the Webflow site needs to be undone, use the following pro
 
 ---
 
-For questions or further assistance with backup and restoration procedures, please contact the Data or Webflow admin team.
