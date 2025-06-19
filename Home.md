@@ -13,7 +13,7 @@ The workflow moves through the following stages:
 
 - **MySQL** – stores structured research data from Excel/Sheets
 - **Tableau** – for data visualization
-- **Webflow** – public-facing site to host dashboards
+- **Webflow** – public-facing site to host dashboards, documents, and org info
 - **GitHub** – documentation and codebase version control
 
 ## 🌐 Live Resources
