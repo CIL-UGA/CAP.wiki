@@ -26,12 +26,6 @@ Check the file name for either `_LIVE` or `_EXTRACT`.
 
 ## 🛠 Troubleshooting Common Issues
 
-### **Issue: SQL update caused incorrect data or broke a report**  
-**Solution:**  
-1. Check `CHANGELOG.md` to identify the latest change.  
-2. Locate the SQL script used for the update.  
-3. If needed, manually roll back using a backup or reverse script.  
-4. Contact the Data Lead if you're unsure.
 
 ---
 
@@ -46,13 +40,6 @@ Check the file name for either `_LIVE` or `_EXTRACT`.
 2. Validate data sources and filters.  
 3. Republish the dashboard to Tableau Server.  
 4. Clear browser cache and retry.
-
----
-
-### **Issue: Webflow site changes aren’t showing live**  
-**Solution:**  
-- Make sure you clicked **Publish to [domain]** in Webflow.  
-- If the publish succeeded but the changes still don’t appear, try clearing your browser cache or viewing in Incognito mode.
 
 ---
 
