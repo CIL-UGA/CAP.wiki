@@ -49,7 +49,7 @@ Password: reality1*
 
 ### Step 3: Publish to Tableau Public
 
-Use the following credentials:
+Use the following login:
 
 ```
 Username: Scott.Guenther@uga.edu
