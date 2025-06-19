@@ -6,10 +6,6 @@ This page contains frequently asked questions and solutions to common issues rel
 
 ## ❓ Frequently Asked Questions
 
-### **Q: How do I request access to the database or Tableau Server?**  
-**A:** Submit a request to the Data or IT team via Slack or email. Include your GitHub username, the environment (dev/prod), and the level of access needed.
-
----
 
 ### **Q: What’s the difference between LIVE and EXTRACT in Tableau workbooks?**  
 **A:**  
