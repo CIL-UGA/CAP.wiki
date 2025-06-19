@@ -65,5 +65,3 @@ Before updating the live site, preview dashboard links and behavior.
   - If everything works on staging, push the site to the **custom domain** (e.g., `circularityinformatics.org`).
 
 ---
-
-> 🛠️ **Tip:** It’s helpful to test on multiple browsers and screen sizes to catch UI-related issues in both Tableau and Webflow.
