@@ -40,4 +40,3 @@ Notes: (Optional)
 
 ---
 
-For questions or help formatting your entry, ask a team member or check a recent example in this file.
