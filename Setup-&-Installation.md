@@ -67,4 +67,3 @@ Password: NSFxCAP2025!
 
 ---
 
-> ⚠️ **Important:** These credentials are intended for internal team use only. If this documentation is ever made public, you must remove or secure these credentials using environment variables or a password manager.
